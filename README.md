@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/profile-photo.jpg" alt="Harsimran Singh" width="140" />
+</p>
+
 <h1 align="center">Harsimran Singh</h1>
 
 <p align="center">
